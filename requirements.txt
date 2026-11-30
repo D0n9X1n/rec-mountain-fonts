@@ -1,6 +1,6 @@
 fonttools==4.67.0
 opentype-feature-freezer==1.32.2
 pillow==13.0.0
-pyyaml==6.0.3
+pyyaml==6.0.4
 skia-pathops==0.9.2
 ttfautohint-py==0.6.1
